@@ -1,0 +1,13 @@
+cffi library not installed from requirement as it caused conflicts for other libraries
+vir_env\Scripts\activate to activate the venv named : vir_env
+
+
+
+1.stocks data ---historical data Angel One API
+2.Market share data of all companies 
+3.Angel one company ticker\tokens
+4.Indices data --------  https://www.nseindia.com/market-data/live-market-indices
+5.Personal portfolio tracker 
+6.Mutual Fund data ------AMFI
+7.Understand economic factor on investing repo rate , foreign reserves etc and its frequency ????
+8.
